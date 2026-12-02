@@ -35,6 +35,10 @@ sites:
   - name: Trànsit (RSS)
     url: https://latdg-transit.ignasicorney.workers.dev/
     expectedStatusCodes: [200, 204, 400, 401, 403, 404, 405]
+  # 02.12.2026: lector de pàgines (substitueix Jina). Sense ?url= respon 400: és viu.
+  - name: Lector de pàgines
+    url: https://latdg-lector.ignasicorney.workers.dev/
+    expectedStatusCodes: [200, 400]
   # 01.11.2026: les pàgines de La TdG.
   - name: La TdG ampliada
     url: https://latdg.github.io/tauler/
